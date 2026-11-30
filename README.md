@@ -1,5 +1,7 @@
 # Subcubic graphs of edge partition dimension three and unbounded edge metric dimension
 
+[![Zenodo DOI for version 0.1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.24667490.svg)](https://doi.org/10.5281/zenodo.24667490)
+
 **Haohe Chen** · [ORCID](https://orcid.org/0009-0007-5511-6050)
 
 Kuziak, Maritz, Vetrík and Yero asked whether every connected graph with edge partition dimension three has edge metric dimension between two and three. A ten-vertex subcubic graph has the two dimensions **3 and 4**. Moreover, for every integer $q\ge 2$, there is a subcubic tree $F_q$ with
@@ -46,4 +48,6 @@ The verifier checks the frozen source bytes, runs Lake and recompiles the indivi
 
 ## Citation and licensing
 
-Cite Haohe Chen, *Subcubic graphs of edge partition dimension three and unbounded edge metric dimension*, version 0.1.0. Code and Lean proofs are licensed under MIT. Original documentation and data are licensed under CC BY 4.0. [Citation metadata](CITATION.cff) · [License terms](LICENSE)
+Cite Haohe Chen (2026), *Subcubic graphs of edge partition dimension three and unbounded edge metric dimension*, version 0.1.0, Zenodo. [Version DOI](https://doi.org/10.5281/zenodo.24667490) · [All versions](https://doi.org/10.5281/zenodo.24667489) · [Citation metadata](CITATION.cff)
+
+Code and Lean proofs are licensed under MIT. Original documentation and data are licensed under CC BY 4.0. [License terms](LICENSE)
