@@ -1,0 +1,13 @@
+/.lake/
+/dist/
+/candidates.md
+/sources/
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean
+*.tmp
+/results/.openalex-pages.json
+.env
+.env.*
+.DS_Store

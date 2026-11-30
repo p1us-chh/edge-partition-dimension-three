@@ -1,0 +1,14 @@
+$ lake env lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+[exit 0]
+$ lake build
+✔ [6446/6448] Built SanityCheck (12s)
+Build completed successfully (6448 jobs).
+[exit 0]
+$ lake env lean SanityCheck.lean
+[exit 0]
+2026-11-30T00:31:55.485965+00:00 UTC
+93aa51387e1761f64b06ed13ba4267cbfea6c4915adc0ee73f5e10294adca928  Defs.lean
+3e1037d20e1f34555c14e5cfbc5c85651c6d73c419003992371fcd4aff04d6ff  Target.lean
+2e79cc3a9a21341a22ba7a46b56bd8b7df89e4331b9f788c790675be0d70ac0e  SanityCheck.lean
+1183efad9754038237c804f4c28261ae10b4883fc374c47d21d04a2f0addb635  results/frozen.sha256

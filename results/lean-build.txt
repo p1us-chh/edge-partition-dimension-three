@@ -1,0 +1,29 @@
+93aa51387e1761f64b06ed13ba4267cbfea6c4915adc0ee73f5e10294adca928  Defs.lean
+3e1037d20e1f34555c14e5cfbc5c85651c6d73c419003992371fcd4aff04d6ff  Target.lean
+2e79cc3a9a21341a22ba7a46b56bd8b7df89e4331b9f788c790675be0d70ac0e  SanityCheck.lean
+1183efad9754038237c804f4c28261ae10b4883fc374c47d21d04a2f0addb635  results/frozen.sha256
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+$ lake env lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+[exit 0]
+$ lake build
+ℹ [6448/6450] Replayed Proof
+info: Proof.lean:652:0: 'EdgeDimensions.houses_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proof.lean:653:0: 'EdgeDimensions.fork_tree_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proof.lean:654:0: 'EdgeDimensions.problem31_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proof.lean:655:0: 'EdgeDimensions.unbounded_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6450 jobs).
+[exit 0]
+$ lake env lean Defs.lean
+[exit 0]
+$ lake env lean Target.lean
+[exit 0]
+$ lake env lean SanityCheck.lean
+[exit 0]
+$ lake env lean Proof.lean
+'EdgeDimensions.houses_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeDimensions.fork_tree_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeDimensions.problem31_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeDimensions.unbounded_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0]
+Frozen sources and all four kernel reports verified.

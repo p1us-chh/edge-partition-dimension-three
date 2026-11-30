@@ -1,0 +1,23 @@
+{
+  "title": "Subcubic graphs of edge partition dimension three and unbounded edge metric dimension",
+  "version": "0.1.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Chen, Haohe",
+      "orcid": "0009-0007-5511-6050",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "<p>Lean 4.36.0 proofs and reproducible graph enumerations answering Problem 3.1 of Kuziak, Maritz, Vetrík and Yero (2023). An explicit ten-vertex subcubic graph has edge partition dimension 3 and edge metric dimension 4. For every integer q ≥ 2, a subcubic tree on 5q+1 vertices has edge partition dimension 3 and edge metric dimension q. Two independent exact algorithms check the smallest counterexample order using all 104,000 connected isomorphism classes of maximum degree at most four through order ten.</p><p>The code and Lean formalization are licensed under MIT. Original documentation and data are licensed under CC BY 4.0. See the LICENSE file for the scope of each license.</p>",
+  "keywords": ["edge partition dimension", "edge metric dimension", "subcubic trees", "chemical graph theory", "Lean 4", "nauty"],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.47443/dml.2023.010",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}
