@@ -7,7 +7,7 @@
 Kuziak, Maritz, Vetrík and Yero asked whether every connected graph with edge partition dimension three has edge metric dimension between two and three. A ten-vertex subcubic graph has the two dimensions **3 and 4**. Moreover, for every integer $q\ge 2$, there is a subcubic tree $F_q$ with
 
 $$
-|V(F_q)|=5q+1,\qquad \operatorname{epd}(F_q)=3,\qquad \operatorname{edim}(F_q)=q.
+|V(F_q)|=5q+1,\qquad \mathrm{epd}(F_q)=3,\qquad \mathrm{edim}(F_q)=q.
 $$
 
 Thus there is no upper bound on edge metric dimension at fixed edge partition dimension three, even among trees of maximum degree three. The original question is Problem 3.1 on p. 38 of *The edge partition dimension of graphs*, Discrete Mathematics Letters 12 (2023), 34–39. [Original paper](https://doi.org/10.47443/dml.2023.010)
@@ -29,7 +29,7 @@ All four kernel reports list `propext`, `Classical.choice` and `Quot.sound`. The
 
 ## The smallest order
 
-Two independent integer algorithms agreed on all 104,000 connected isomorphism classes of maximum degree at most four through order ten. There were no counterexamples among the 14,598 graphs below order ten. Of the 89,402 at order ten, exactly eleven were counterexamples, including one of maximum degree three. Corollary 2.3 of the original paper gives $\Delta(G)\le 2^{\operatorname{epd}(G)-1}$, so this exhausts every possible smaller connected graph for this question. A separate tree census found its first counterexamples at order twelve, where three of 355 chemical trees qualified. These minimal-order statements come from enumeration. [Search data and witnesses](results/search.json)
+Two independent integer algorithms agreed on all 104,000 connected isomorphism classes of maximum degree at most four through order ten. There were no counterexamples among the 14,598 graphs below order ten. Of the 89,402 at order ten, exactly eleven were counterexamples, including one of maximum degree three. Corollary 2.3 of the original paper gives $\Delta(G)\le 2^{\mathrm{epd}(G)-1}$, so this exhausts every possible smaller connected graph for this question. A separate tree census found its first counterexamples at order twelve, where three of 355 chemical trees qualified. These minimal-order statements come from enumeration. [Search data and witnesses](results/search.json)
 
 ## Reproduce the results
 
